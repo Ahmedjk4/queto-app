@@ -1,0 +1,40 @@
+{
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "commitType": "docs",
+  "commitConvention": "angular",
+  "contributors": [
+    {
+      "login": "OmarYasser",
+      "name": "Omar Yasser",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13997703?v=4",
+      "profile": "https://github.com/omaryasser",
+      "contributions": [
+        "design"
+      ]
+    },
+    {
+      "login": "Ahmedjk4",
+      "name": "Ahmed",
+      "avatar_url": "https://avatars.githubusercontent.com/u/70341756?v=4",
+      "profile": "https://github.com/Ahmedjk4",
+      "contributions": [
+        "code",
+        "design",
+        "audio",
+        "data",
+        "example",
+        "tutorial"
+      ]
+    }
+  ],
+  "contributorsPerLine": 7,
+  "skipCi": true,
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "projectName": "queto-concept",
+  "projectOwner": "Ahmedjk4"
+}
